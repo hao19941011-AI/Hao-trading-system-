@@ -1,0 +1,27 @@
+name: GBPUSD 復盤配圖
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04_我的市場觀察與復盤/2026年/12月/2026-12-30_GBPUSD/待上傳/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gbpusd-replay
+jobs:
+  pair:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - working-directory: '04_我的市場觀察與復盤/2026年/12月/2026-12-30_GBPUSD/'
+        run: |
+          python3 配圖.py
+          git add -- README.md
+          if test -d 圖表; then git add -- 圖表; fi
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m '配對鎊美復盤截圖'
+          git push origin HEAD:main
