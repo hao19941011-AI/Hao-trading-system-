@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 from hashlib import sha256
 from zipfile import ZipFile
@@ -49,7 +50,22 @@ def archive(box):
             if not dest.exists():
                 dest.write_bytes(data)
             link = f'![交易截圖](交易截圖/{filename})'
-            if link not in body:
+            if link in body:
+                continue
+            # 僅依紀錄中指定的日期、時間或明確檔名配圖。
+            slots = re.findall(r'<!-- chart:(\d{4}-\d\d-\d\d):(\d\d):(\d\d):(\d\d):(\w+) -->\n\*待補[^\n]*', body)
+            matches = []
+            for day, hour, minute, second, label in slots:
+                period = "下午" if int(hour) >= 12 else "上午"
+                local_hour = int(hour) % 12 or 12
+                pattern = rf'.*{day}\s*(?:{period}\s*0?{local_hour}|{hour})[.:]{minute}[.:]{second}'
+                if source.stem == label or re.fullmatch(pattern, source.stem):
+                    matches.append(f'<!-- chart:{day}:{hour}:{minute}:{second}:{label} -->')
+            if len(batch) == 1 and len(matches) == 1:
+                start = body.index(matches[0])
+                end = body.find('\n', start + len(matches[0]) + 1)
+                body = body[:start] + link + (body[end:] if end >= 0 else '\n')
+            else:
                 if '## 交易截圖原檔' not in body:
                     body = body.rstrip() + '\n\n## 交易截圖原檔\n'
                 body += '\n' + link + '\n'
