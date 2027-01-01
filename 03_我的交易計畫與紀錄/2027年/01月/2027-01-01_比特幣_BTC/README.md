@@ -5,7 +5,7 @@
 ## 🌳 交易思考樹狀圖
 
 **BTCUSD｜隱形蓋子下的低點變化**  
-點選時間、格局或圖號即可展開截圖，再點一次收起。點圖片可看原圖。時間為截圖時間。
+點右欄圖號展開截圖，再點一次收起。左欄保留觀察文字。點圖片可看原圖。時間為截圖時間。
 
 <details open>
 <summary><strong>2026 年 12 月 ── 12/31｜前日觀察</strong></summary>
@@ -21,27 +21,26 @@
 
 <details open>
 <summary><strong>2027 年 01 月 ── 01/01｜當日追蹤</strong></summary>
-<blockquote>
-<details>
-<summary><strong>├─ 07:57｜H4｜圖 01</strong></summary>
-<p><a href="./images/2027-01-01_比特幣_H4_在大格局頂上隱形蓋子的價格結構觀察.png"><img src="./images/2027-01-01_比特幣_H4_在大格局頂上隱形蓋子的價格結構觀察.png" width="330" alt="BTCUSD 2027-01-01 ├─ 07:57｜H4｜圖 01"></a></p>
-</details>
-<p>├─ 變化：價格接近 51,000 後放量回跌。<br>
+<table>
+<tr><th align="left">時間格局與觀察</th><th>交易截圖</th></tr>
+<tr><td valign="top" width="60%"><strong>├─ 07:57｜H4</strong><p>├─ 變化：價格接近 51,000 後放量回跌。<br>
 ├─ 對照前日：這次低點仍略高於前低，墊高結構未變。<br>
-└─ 判斷：大方向維持偏多，轉看 H1 回落節奏。</p>
-<details>
-<summary><strong>└─ 08:01｜H1｜圖 02</strong></summary>
-<p><a href="./images/2027-01-01_比特幣_H1_在大格局頂上隱形蓋子的價格結構觀察.png"><img src="./images/2027-01-01_比特幣_H1_在大格局頂上隱形蓋子的價格結構觀察.png" width="330" alt="BTCUSD 2027-01-01 └─ 08:01｜H1｜圖 02"></a></p>
-</details>
-<p>目前還在等回跌放緩，不預設回跌終點。</p>
-<blockquote>
+└─ 判斷：大方向維持偏多，轉看 H1 回落節奏。</p></td><td valign="top" width="40%"><details>
+<summary><strong>圖 01 · H4</strong></summary>
+<p><a href="./images/2027-01-01_比特幣_H4_在大格局頂上隱形蓋子的價格結構觀察.png"><img src="./images/2027-01-01_比特幣_H4_在大格局頂上隱形蓋子的價格結構觀察.png" width="250" alt="BTCUSD 2027-01-01 ├─ 07:57｜H4｜圖 01"></a></p>
+</details></td></tr>
+<tr><td valign="top" width="60%"><strong>└─ 08:01｜H1</strong><p>目前還在等回跌放緩，不預設回跌終點。</p>
+
 <p><strong>01/02–01/03｜市場想像與行動條件（待確認）</strong><br>
 ├─ 低點持續下移 → 繼續觀察<br>
 ├─ 低點不再下移 → 回跌放緩，等待打底<br>
 │　└─ 若逐漸形成底部 → 才考慮小額嘗試做多<br>
 └─ 出現其他走勢 → 重新觀察價格結構</p>
-</blockquote>
-</blockquote>
+</td><td valign="top" width="40%"><details>
+<summary><strong>圖 02 · H1</strong></summary>
+<p><a href="./images/2027-01-01_比特幣_H1_在大格局頂上隱形蓋子的價格結構觀察.png"><img src="./images/2027-01-01_比特幣_H1_在大格局頂上隱形蓋子的價格結構觀察.png" width="250" alt="BTCUSD 2027-01-01 └─ 08:01｜H1｜圖 02"></a></p>
+</details></td></tr>
+</table>
 </details>
 
 ---
